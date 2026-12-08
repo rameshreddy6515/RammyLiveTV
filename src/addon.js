@@ -35,7 +35,7 @@ const manifest = {
     {
       type: "tv",
       id: "live-channels",
-      name: "Live TV",
+      name: "RammyLiveTv",
       extra: [
         { name: "search", isRequired: false },
         { name: "genre", options: TV_CATEGORIES, isRequired: false },
