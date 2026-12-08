@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: rammylivetv
+    runtime: docker
+    plan: free
+    healthCheckPath: /health

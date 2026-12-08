@@ -1,0 +1,20 @@
+{
+  "name": "remote-media-addon",
+  "version": "0.1.0",
+  "description": "Configurable Stremio addon backed by a remote JSON media source",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "verify": "npm test",
+    "publish:stremio": "node scripts/publish.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.6.0"
+  }
+}
