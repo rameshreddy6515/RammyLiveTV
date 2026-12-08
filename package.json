@@ -8,7 +8,8 @@
     "start": "node src/index.js",
     "dev": "node --watch src/index.js",
     "verify": "npm test",
-    "publish:stremio": "node scripts/publish.js"
+    "publish:stremio": "node scripts/publish.js",
+    "check:streams": "node scripts/check-streams.js"
   },
   "keywords": [],
   "author": "",

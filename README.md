@@ -78,3 +78,10 @@ npm run publish:stremio -- https://your-domain/manifest.json
 ```
 
 Publishing lists the addon in Stremio's community addons. Only publish a stable URL, since users install that exact address.
+
+## Keeping the channel list healthy
+
+Many community streams go offline over time.  downloads the TV Explorer list, tests every stream (and the first variant of each HLS playlist), and writes only working streams to . The hosted addon loads that file from GitHub, so refreshing the list is:
+
+\
+The check runs from your own network, so geo-restricted streams are judged from your location. The addon picks up the new file within 5 minutes without a redeploy.
