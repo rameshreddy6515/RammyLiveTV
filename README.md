@@ -81,7 +81,13 @@ Publishing lists the addon in Stremio's community addons. Only publish a stable 
 
 ## Keeping the channel list healthy
 
-Many community streams go offline over time.  downloads the TV Explorer list, tests every stream (and the first variant of each HLS playlist), and writes only working streams to . The hosted addon loads that file from GitHub, so refreshing the list is:
+Many community streams go offline over time. `npm run check:streams` downloads the TV Explorer list, tests every stream (and the first variant of each HLS playlist), and writes only working streams to `data/channels.alive.json`. The hosted addon loads that file from GitHub, so refreshing the list is:
 
-\
+```sh
+npm run check:streams
+git add data/channels.alive.json
+git commit -m "Refresh channel list"
+git push
+```
+
 The check runs from your own network, so geo-restricted streams are judged from your location. The addon picks up the new file within 5 minutes without a redeploy.
